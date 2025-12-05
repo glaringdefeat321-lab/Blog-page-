@@ -1,0 +1,179 @@
+/* ----------------- GENERAL ----------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0e0e0e; /* dark modern base */
+    color: #e0e0e0;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ----------------- HEADER ----------------- */
+header {
+    background: linear-gradient(90deg, #ff6f61, #ffdd00);
+    padding: 25px 10px;
+    box-shadow: 0 0 25px #ff6f61, 0 0 50px #ffdd00;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    color: #fff;
+    text-shadow: 0 0 10px #ff6f61, 0 0 20px #ffdd00;
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #fff;
+    text-shadow: 0 0 5px #ffdd00;
+}
+
+/* ----------------- MAIN ARTICLES ----------------- */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ARTICLE CARD */
+article {
+    background: rgba(25,25,25,0.8);
+    border: 2px solid #ff6f61;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 20px #ff6f61, 0 0 40px #ffdd00;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 40px #ff6f61, 0 0 80px #ffdd00;
+}
+
+/* ARTICLE HEADINGS */
+article h2 {
+    color: #ffdd00;
+    text-shadow: 0 0 5px #ffdd00;
+}
+
+article p {
+    margin: 15px 0;
+    color: #e0e0e0;
+}
+
+/* IMAGES */
+article img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 0 15px #ff6f61;
+    transition: transform 0.5s, box-shadow 0.5s;
+}
+
+article img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff6f61, 0 0 50px #ffdd00;
+}
+
+/* BLOCKQUOTE */
+blockquote {
+    border-left: 5px solid #ff6f61;
+    padding-left: 15px;
+    font-style: italic;
+    color: #ffdd00;
+    margin: 20px 0;
+    text-shadow: 0 0 5px #ffdd00;
+}
+
+/* ----------------- SIDEBAR ----------------- */
+aside {
+    background: rgba(25,25,25,0.8);
+    border-left: 5px solid #ff6f61;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 350px;
+    box-shadow: 0 0 20px #ff6f61;
+}
+
+aside h3 {
+    color: #ffdd00;
+    text-shadow: 0 0 5px #ffdd00;
+    margin-bottom: 15px;
+}
+
+aside ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+aside ul li {
+    margin: 10px 0;
+}
+
+aside ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+aside ul li a:hover {
+    color: #ff6f61;
+    text-shadow: 0 0 10px #ff6f61;
+}
+
+/* ----------------- TIMESTAMP ----------------- */
+time {
+    color: #ffdd00;
+    font-weight: bold;
+}
+
+/* ----------------- FOOTER ----------------- */
+footer {
+    background: #111;
+    color: #ff6f61;
+    text-align: center;
+    padding: 15px;
+    text-shadow: 0 0 10px #ff6f61;
+    border-top: 2px solid #ffdd00;
+    margin-top: 40px;
+}
+
+/* ----------------- LINKS & HOVER EFFECTS ----------------- */
+a {
+    color: #ff6f61;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffdd00;
+    text-shadow: 0 0 10px #ffdd00;
+}
+
+/* ----------------- RESPONSIVE ----------------- */
+@media screen and (min-width: 900px) {
+    main {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    main article {
+        flex: 0 0 65%;
+    }
+    aside {
+        flex: 0 0 30%;
+        margin-top: 0;
+    }
+}
